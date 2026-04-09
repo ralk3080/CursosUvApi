@@ -8,6 +8,7 @@ namespace Application.DTOs
     int Id,
     string Name,
     string Description,
+    bool Active,
     int TotalCursos
     );
 }

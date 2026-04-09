@@ -11,7 +11,7 @@ public static class ServiceRegistration
         services.AddAutoMapper(cfg => { }, typeof(MappingProfile));
 
 
-        services.AddSingleton<CategoryFactory>();
+        //services.AddSingleton<CategoryFactory>();
         services.AddSingleton<InstructorFactory>();
         return services;
     }

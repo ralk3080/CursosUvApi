@@ -3,56 +3,12 @@
   "WorkspaceRootPath": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\mappings\\categoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\mappings\\categoryfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\repositories\\instructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repositories\\instructorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\repositories\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repositories\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\mappings\\instructorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\mappings\\instructorfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\createinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\createinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\updatecategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\updateinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\updateinstructordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,166 +18,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "InstructorRepository.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\InstructorRepository.cs",
-              "RelativeDocumentMoniker": "Persistence\\Repositories\\InstructorRepository.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\InstructorRepository.cs",
-              "RelativeToolTip": "Persistence\\Repositories\\InstructorRepository.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAowCEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:31:26.744Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "CategoriaRepository.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\CategoriaRepository.cs",
-              "RelativeDocumentMoniker": "Persistence\\Repositories\\CategoriaRepository.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\CategoriaRepository.cs",
-              "RelativeToolTip": "Persistence\\Repositories\\CategoriaRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:31:23.644Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "Application\\ServiceRegistration.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\ServiceRegistration.cs",
-              "RelativeToolTip": "Application\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:25:44.284Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "InstructorController.cs",
               "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\InstructorController.cs",
               "RelativeDocumentMoniker": "Api\\Controllers\\InstructorController.cs",
               "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\InstructorController.cs",
               "RelativeToolTip": "Api\\Controllers\\InstructorController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAuwDAAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB0AAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T19:37:26.309Z",
+              "WhenOpened": "2026-04-09T20:38:52.119Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "Persistence\\ServiceRegistration.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\ServiceRegistration.cs",
-              "RelativeToolTip": "Persistence\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAABMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T19:21:15.231Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "CategoryController.cs",
               "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\CategoryController.cs",
               "RelativeDocumentMoniker": "Api\\Controllers\\CategoryController.cs",
               "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\CategoryController.cs",
               "RelativeToolTip": "Api\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowDUAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T19:24:22.875Z",
+              "WhenOpened": "2026-04-09T20:27:24.203Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\Repository.cs",
-              "RelativeDocumentMoniker": "Persistence\\Repositories\\Repository.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\Repository.cs",
-              "RelativeToolTip": "Persistence\\Repositories\\Repository.cs",
-              "ViewState": "AgIAAKEAAAAAAAAAAAAewLAAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T19:25:52.379Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryFactory.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\CategoryFactory.cs",
-              "RelativeDocumentMoniker": "Application\\Mappings\\CategoryFactory.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\CategoryFactory.cs",
-              "RelativeToolTip": "Application\\Mappings\\CategoryFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:18:06.874Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "InstructorFactory.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\InstructorFactory.cs",
-              "RelativeDocumentMoniker": "Application\\Mappings\\InstructorFactory.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\InstructorFactory.cs",
-              "RelativeToolTip": "Application\\Mappings\\InstructorFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:40:08.302Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CreateCategoryDto.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\CreateCategoryDto.cs",
-              "RelativeDocumentMoniker": "Application\\DTOs\\CreateCategoryDto.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\CreateCategoryDto.cs",
-              "RelativeToolTip": "Application\\DTOs\\CreateCategoryDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:42:57.024Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "CreateInstructorDto.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\CreateInstructorDto.cs",
-              "RelativeDocumentMoniker": "Application\\DTOs\\CreateInstructorDto.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\CreateInstructorDto.cs",
-              "RelativeToolTip": "Application\\DTOs\\CreateInstructorDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:43:27.795Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "UpdateCategoryDto.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\UpdateCategoryDto.cs",
-              "RelativeDocumentMoniker": "Application\\DTOs\\UpdateCategoryDto.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\UpdateCategoryDto.cs",
-              "RelativeToolTip": "Application\\DTOs\\UpdateCategoryDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:44:13.496Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "UpdateInstructorDto.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\UpdateInstructorDto.cs",
-              "RelativeDocumentMoniker": "Application\\DTOs\\UpdateInstructorDto.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\UpdateInstructorDto.cs",
-              "RelativeToolTip": "Application\\DTOs\\UpdateInstructorDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-08T20:44:05.35Z"
             }
           ]
         }

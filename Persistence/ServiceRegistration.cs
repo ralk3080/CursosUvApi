@@ -22,8 +22,10 @@ namespace Persistence
                     configuration.GetConnectionString("DefaultConnection")
             ));
 
-            services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
 
+            services.AddScoped<IUnitOfWork, UnitOfWork>();
+
+            //services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
             //services.AddScoped<ICategoryRepository, CategoriaRepository>();
             //services.AddScoped<IInstructorRepository, InstructorRepository>();
 

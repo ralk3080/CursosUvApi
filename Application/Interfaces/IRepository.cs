@@ -42,6 +42,6 @@ namespace Application.Interfaces
         Task DeleteRangeAsync(IEnumerable<int> ids, CancellationToken cancellationToken = default);
 
         // ── PERSISTENCIA ─────────────────────────────────────────────
-        Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
+        //Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
     }
 }

@@ -1,7 +1,8 @@
+using Api.Extensions;
+using Api.Middleware;
+using Application;
 using Persistence;
 using Scalar.AspNetCore;
-using Application;
-using Api.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,6 +15,8 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+app.UseMiddleware<ExceptionMiddleware>();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
