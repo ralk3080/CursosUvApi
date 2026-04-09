@@ -50,12 +50,14 @@ namespace Api.Controllers
                 return BadRequest(ModelState);
             }
 
-            var addCategory = mapper.Map<Category>(category);
+            //var addCategory = mapper.Map<Category>(category);
+            var addCategory = categoryFactory.ToEntity(category);
 
             await repository.AddAsync(addCategory);
             await repository.SaveChangesAsync(cancellationToken);
 
-            var createdCategory = mapper.Map<CategoryDto>(addCategory);
+            //var createdCategory = mapper.Map<CategoryDto>(addCategory);
+            var createdCategory = categoryFactory.ToDto(addCategory);
 
             return CreatedAtAction(
                 nameof(GetById),

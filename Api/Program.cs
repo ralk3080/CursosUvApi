@@ -1,6 +1,7 @@
 using Persistence;
 using Scalar.AspNetCore;
 using Application;
+using Api.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -31,5 +32,7 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 
 app.MapControllers();
+var cadena = "hola mundo";
+var cadenaMayusculas = cadena.AMayusculas();
 
 app.Run();
