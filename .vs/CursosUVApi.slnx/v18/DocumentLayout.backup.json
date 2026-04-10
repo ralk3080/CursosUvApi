@@ -3,24 +3,52 @@
   "WorkspaceRootPath": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\baseapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\common\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\common\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\mappings\\studentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\mappings\\studentextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\mappings\\inscriptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\mappings\\inscriptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\inscriptiondtorecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\inscriptiondtorecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{727CFD8C-23B7-C991-64E7-E71059A345FA}|Persistence\\Persistence.csproj|solutionrelative:persistence\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\application\\dtos\\studentdtorecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\dtos\\studentdtorecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\domain\\entities\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\inscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBFA08EA-AECE-205F-7B85-326FD0B81BAD}|Api\\Api.csproj|solutionrelative:api\\controllers\\instructorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|d:\\curso net 10\\proyectodia1\\cursouvapi git\\cursosuvapi\\domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +58,162 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CategoryController.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\CategoryController.cs",
-              "RelativeDocumentMoniker": "Api\\Controllers\\CategoryController.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\CategoryController.cs",
-              "RelativeToolTip": "Api\\Controllers\\CategoryController.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAA5wC8AAAA4AAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Persistence\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Persistence\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBUAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T20:27:24.203Z",
+              "WhenOpened": "2026-04-10T20:22:55.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InscriptionDtoRecord.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\InscriptionDtoRecord.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\InscriptionDtoRecord.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\InscriptionDtoRecord.cs",
+              "RelativeToolTip": "Application\\DTOs\\InscriptionDtoRecord.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T20:06:22.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Inscription.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Domain\\Entities\\Inscription.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Inscription.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Domain\\Entities\\Inscription.cs",
+              "RelativeToolTip": "Domain\\Entities\\Inscription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T20:03:13.739Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ApiResponse.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Common\\Models\\ApiResponse.cs",
-              "RelativeDocumentMoniker": "Application\\Common\\Models\\ApiResponse.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Common\\Models\\ApiResponse.cs",
-              "RelativeToolTip": "Application\\Common\\Models\\ApiResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Title": "StudentExtensions.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\StudentExtensions.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\StudentExtensions.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\StudentExtensions.cs",
+              "RelativeToolTip": "Application\\Mappings\\StudentExtensions.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAASwBcAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T20:25:46.649Z",
+              "WhenOpened": "2026-04-10T20:02:56.566Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "BaseApiController.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\BaseApiController.cs",
-              "RelativeDocumentMoniker": "Api\\Controllers\\BaseApiController.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\BaseApiController.cs",
-              "RelativeToolTip": "Api\\Controllers\\BaseApiController.cs",
-              "ViewState": "AgIAADQAAAAAAAAAAAAhwEQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "StudentDtoRecords.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\StudentDtoRecords.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\StudentDtoRecords.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\DTOs\\StudentDtoRecords.cs",
+              "RelativeToolTip": "Application\\DTOs\\StudentDtoRecords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T20:25:06.533Z",
+              "WhenOpened": "2026-04-10T20:02:15.011Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Program.cs",
-              "RelativeDocumentMoniker": "Api\\Program.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Program.cs",
-              "RelativeToolTip": "Api\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "Persistence\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Persistence\\Repositories\\Repository.cs",
+              "RelativeToolTip": "Persistence\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T20:21:59.036Z",
+              "WhenOpened": "2026-04-10T19:57:11.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Domain\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Student.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Domain\\Entities\\Student.cs",
+              "RelativeToolTip": "Domain\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:57:32.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\StudentService.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Services\\StudentService.cs",
+              "RelativeToolTip": "Application\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwCQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:57:30.347Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ExceptionMiddleware.cs",
-              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Middleware\\ExceptionMiddleware.cs",
-              "RelativeDocumentMoniker": "Api\\Middleware\\ExceptionMiddleware.cs",
-              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Middleware\\ExceptionMiddleware.cs",
-              "RelativeToolTip": "Api\\Middleware\\ExceptionMiddleware.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\StudentController.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Api\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACIAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T20:19:20.223Z",
+              "WhenOpened": "2026-04-10T19:56:57.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InscriptionExtensions.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\InscriptionExtensions.cs",
+              "RelativeDocumentMoniker": "Application\\Mappings\\InscriptionExtensions.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Mappings\\InscriptionExtensions.cs",
+              "RelativeToolTip": "Application\\Mappings\\InscriptionExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAASwBQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T20:07:09.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "Application\\Interfaces\\IStudentService.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Application\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "Application\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T20:11:17.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InstructorController.cs",
+              "DocumentMoniker": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\InstructorController.cs",
+              "RelativeDocumentMoniker": "Api\\Controllers\\InstructorController.cs",
+              "ToolTip": "D:\\CURSO NET 10\\ProyectoDia1\\CursoUvApi git\\CursosUvApi\\Api\\Controllers\\InstructorController.cs",
+              "RelativeToolTip": "Api\\Controllers\\InstructorController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T19:56:54.092Z",
               "EditorCaption": ""
             }
           ]

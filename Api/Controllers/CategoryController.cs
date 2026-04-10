@@ -2,6 +2,7 @@
 using Application.DTOs;
 using Application.Interfaces;
 using Application.Mappings;
+using Application.Services;
 using AutoMapper;
 using Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
@@ -10,17 +11,16 @@ using Persistence.Context;
 
 namespace Api.Controllers;
 
-public class CategoryController(IUnitOfWork unitOfWork ) : BaseApiController
+public class CategoryController(ICategoryService service) : BaseApiController
 {
-    private readonly IRepository<Category> repository = unitOfWork.Repository<Category>();
+    //private readonly IRepository<Category> repository = unitOfWork.Repository<Category>();
 
     [HttpGet]
     [ProducesResponseType(typeof(ApiResponse<IEnumerable<CategoryDto>>),200)]
     public async Task<ActionResult<ApiResponse<IEnumerable<CategoryDto>>>> Get()
     {
-        var categories = await unitOfWork.Repository<Category>().GetAllAsync();
-        var categoriesDTO = categories.Select(c => c.ToDto());
-        return Success(categoriesDTO);
+        var categories = await service.GetAllAsync();
+        return Success(categories);
     }
 
 
@@ -34,75 +34,52 @@ public class CategoryController(IUnitOfWork unitOfWork ) : BaseApiController
             return BadRequest("El idCategory debe ser mayor a 0");
         }
 
-        var category = await repository.GetByIdAsync(idCategory);
+        var category = await service.GetByIdAsync(idCategory);
 
         if (category == null)
         {
             return NotFound(new { mensaje = $"Categoria con {idCategory} no encontrada"});
         }
 
-        var categoryDto = category.ToDto();
 
-        return Success(categoryDto);
+        return Success(category);
+    }
+
+    [HttpGet("paginado")]
+    public async Task<ActionResult<ApiResponse<PagedResponse<CategoryDto>>>> GetPaginado(
+    [FromQuery] QueryParameters parameters, CancellationToken cancellationToken = default)
+    {
+
+        var categoriasPaginadas = await service.GetPagedAsync(parameters, cancellationToken);
+
+        var pagedResponse = new PagedResponse<CategoryDto>(categoriasPaginadas.Data, categoriasPaginadas.PageNumber,
+            categoriasPaginadas.PageSize, categoriasPaginadas.TotalRecords);
+
+        return Success(pagedResponse);
     }
 
     [HttpPost]
-    public async Task<IActionResult> Post([FromBody] CreateCategoryDto category, CancellationToken cancellationToken)
+    public async Task<ActionResult<ApiResponse<CategoryDto>>> Post([FromBody] CreateCategoryDto categoriaDto, CancellationToken cancellationToken)
     {
-        if (!ModelState.IsValid)
-        {
-            return BadRequest(ModelState);
-        }
 
-        //var addCategory = mapper.Map<Category>(category);
-        var addCategory = category.ToEntity();
+        var categoria = await service.CreateAsync(categoriaDto, cancellationToken);
+        return Created(categoria, nameof(GetById), new { idCategory = categoria.Id }, "Categoría Creada exitosamente");
 
-        await repository.AddAsync(addCategory);
-        await unitOfWork.SaveChangesAsync();
-
-        //var createdCategory = mapper.Map<CategoryDto>(addCategory);
-        var createdCategory = addCategory.ToDto();
-
-        return CreatedAtAction(
-            nameof(GetById),
-            new { idCategory = createdCategory.Id },
-            createdCategory
-        );
     }
 
     [HttpPut("UpdateCategory/{idCategory}")]
-    public async Task<IActionResult> Update(int idCategory, [FromBody] UpdateCategoryDto dto, CancellationToken cancellationToken)
+    public async Task<ActionResult<ApiResponse<CategoryDto>>> Update(int idCategory, [FromBody] UpdateCategoryDto dto, CancellationToken cancellationToken)
     {
-        if (!ModelState.IsValid)
-        {
-            return BadRequest(ModelState);
-        }
+        var categoria = await service.UpdateAsync(idCategory, dto, cancellationToken);
 
-        var entity = await repository.GetByIdAsync(idCategory);
-
-        if (entity is null)
-        {
-            return NotFound(new { mensaje = $"Categoria con {idCategory} no encontrada" });
-        }
-
-        entity.ApplyUpdate(dto);
-        repository.Update(entity);
-        await unitOfWork.SaveChangesAsync();
-
-        return NoContent();
+        return Success(categoria, "Categoria actualizada exitosamente");
     }
 
     [HttpDelete("DeleteCategory/{idCategory}")]
-    public async Task<IActionResult> Delete(int idCategory, CancellationToken cancellationToken)
+    public async Task<ActionResult<ApiResponse<object>>> Delete(int idCategory, CancellationToken cancellationToken)
     {
-        var getCategory = await repository.ExistsAsync(idCategory);
-        if (getCategory is false)
-        {
-            return NotFound();
-        }
-        await repository.DeleteAsync(idCategory);
-        await unitOfWork.SaveChangesAsync();
-        return NoContent();
+        await service.DeleteAsync(idCategory, cancellationToken);
+        return Success<object>(null!, "Categoria eliminada exitosamente");
 
     }
 }

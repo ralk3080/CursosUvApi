@@ -1,4 +1,5 @@
-﻿using Domain.Entities;
+﻿using Application.Common.Models;
+using Domain.Entities;
 using System;
 using System.Collections.Generic;
 using System.Linq.Expressions;
@@ -22,9 +23,9 @@ namespace Application.Interfaces
             Expression<Func<T, bool>> predicate,
             CancellationToken cancellationToken = default);
 
-        //Task<PagedResult<T>> GetPagedAsync(
-        //    QueryParameters parameters,
-        //    CancellationToken cancellationToken = default);
+        Task<PagedResult<T>> GetPagedAsync(
+            QueryParameters parameters,
+            CancellationToken cancellationToken = default);
 
         // ── UTILIDADES ────────────────────────────────────────────────
         Task<bool> ExistsAsync(int id, CancellationToken cancellationToken = default);
